@@ -28,7 +28,7 @@ const Hero = () => {
           
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-shadow-lg">
             Empowering Communities
-            <span className="block text-secondary">Through Education</span>
+            <span className="block text-secondary">Through Education and Skilled Training</span>
           </h1>
           
           <p className="text-xl sm:text-2xl leading-relaxed mb-8 text-primary-foreground/90">
