@@ -26,7 +26,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-1">Location</h3>
-                <p className="text-muted-foreground">Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+                <p className="text-muted-foreground">House # D23, Street #07, Police Housing Colony, Nasir Bagh Road, Peshawar, Pakistan</p>
               </div>
             </div>
 
@@ -36,7 +36,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-1">Email</h3>
-                <p className="text-muted-foreground">info@sheleads.org.pk</p>
+                <p className="text-muted-foreground">sheleads.w.org@gmail.com</p>
               </div>
             </div>
 
@@ -46,7 +46,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-1">Phone</h3>
-                <p className="text-muted-foreground">+92 XXX XXXXXXX</p>
+                <p className="text-muted-foreground">+92 334 5454683</p>
               </div>
             </div>
           </div>
