@@ -20,14 +20,10 @@ const Hero = () => {
         <div className="max-w-3xl">
           <div className="flex items-center gap-3 mb-6">
             <img 
-              src="/lovable-uploads/0adb7226-91a9-473b-80d7-43868a162238.png" 
+              src="/lovable-uploads/5a6e3f5b-00f7-47c3-9cd9-413c3c535505.png" 
               alt="She Leads Welfare Organization Peshawar Logo"
-              className="h-16 w-auto"
+              className="h-20 w-auto"
             />
-            <div className="flex flex-col">
-              <span className="text-2xl font-bold tracking-wide">She Leads</span>
-              <span className="text-sm text-secondary font-semibold">Welfare Organization Peshawar</span>
-            </div>
           </div>
           
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-shadow-lg">
