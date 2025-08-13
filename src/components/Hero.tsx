@@ -18,9 +18,16 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
         <div className="max-w-3xl">
-          <div className="flex items-center gap-2 mb-6">
-            <Heart className="h-8 w-8 text-secondary" fill="currentColor" />
-            <span className="text-2xl font-bold tracking-wide">She Leads</span>
+          <div className="flex items-center gap-3 mb-6">
+            <img 
+              src="/lovable-uploads/0adb7226-91a9-473b-80d7-43868a162238.png" 
+              alt="She Leads Welfare Organization Peshawar Logo"
+              className="h-16 w-auto"
+            />
+            <div className="flex flex-col">
+              <span className="text-2xl font-bold tracking-wide">She Leads</span>
+              <span className="text-sm text-secondary font-semibold">Welfare Organization Peshawar</span>
+            </div>
           </div>
           
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-shadow-lg">
