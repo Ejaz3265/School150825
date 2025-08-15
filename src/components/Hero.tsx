@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Heart } from "lucide-react";
 import heroImage from "@/assets/hero-education.jpg";
+import { Link } from "react-router-dom"; // ✅ Add this import
 
 const Hero = () => {
   return (
@@ -32,14 +33,17 @@ const Hero = () => {
           </h1>
           
           <p className="text-xl sm:text-2xl leading-relaxed mb-8 text-primary-foreground/90">
-            Dedicated to promoting education, providing skills training, and creating job opportunities for underprivileged communities in Peshawar.
+            Dedicated to promoting education, providing skills training, and creating job opportunities for underprivileged communities in KPK.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" variant="secondary" className="text-lg px-8 py-6 group">
-              Support Our Mission
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
+            {/* ✅ Wrap button with Link and close properly */}
+            <Link to="/contact">
+              <Button size="lg" variant="secondary" className="text-lg px-8 py-6 group">
+                Support Our Mission
+                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </Link>
             <Button size="lg" variant="outline" className="text-lg px-8 py-6 text-white border-white/30 hover:bg-white/10">
               Learn More
             </Button>

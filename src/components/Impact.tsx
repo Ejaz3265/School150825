@@ -39,7 +39,7 @@ const Impact = () => {
         <div className="w-24 h-1 bg-secondary mx-auto mb-8"></div>
         <p className="text-xl text-primary-foreground/90 max-w-3xl mx-auto">
           Our ambitious goals for 2026 to expand our reach and create even greater 
-          impact in communities across Peshawar.
+          impact in communities across KPK.
         </p>
       </div>
 
